@@ -6,7 +6,8 @@
 - **Backend**: Express.js + Node.js (RESTful API, Parameterized SQL Queries)
 - **Database**: PostgreSQL (Hosted on Supabase Cloud with SSL)
 - **Course**: CS348 — Information Systems
-
+- **Application hosting:** Google Cloud Run
+- **Live application:** https://vitalityhub-659048858872.us-central1.run.app
 ---
 
 ## 🚀 Quick Start
@@ -127,11 +128,3 @@ In a concurrent scenario, one update locks and commits first; another update to 
 
 ## AI Usage
 GitHub Copilot in VS Code assisted with reviewing the project requirements and code, refining SQL/API validation and transaction handling, checking index choices, and drafting documentation and demo notes. I reviewed and tested the resulting changes: the client production build passed, the database seed completed, the health and report endpoints returned expected data, invalid report ranges returned `400`, and a temporary product passed insert/update/delete testing. 
-
-### Submission checklist
-
-- Record one final demo lasting **5–10 minutes** and include the Stage 3 code/concepts above.
-- Include the application URL if deployed and the code/GitHub URL.
-- Keep `server/.env` and all credentials out of the repository; use `.env.example` for setup guidance.
-- If you resume GCP extra-credit work, verify the live app, database, budget settings, and final URL, and remove temporary resources after the grading window.
-
